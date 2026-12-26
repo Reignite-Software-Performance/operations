@@ -1,0 +1,22 @@
+{
+  "name": "reignite-control-plane-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Separate, read-only Control Plane MCP: agent list, bot stats, live metrics, health probes.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "control-plane-mcp": "dist/bin.js" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
