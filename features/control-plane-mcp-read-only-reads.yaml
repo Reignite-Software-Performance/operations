@@ -1,0 +1,11 @@
+id: control-plane-mcp-read-only-reads
+project: operations
+title: 'Control Plane MCP: read-only agent and health reads'
+description: A Control Plane MCP, separate from the Reignite MCP, exposing read-only agent list, bot stats, live metrics and health probes. Never exposes the shared control-plane token.
+prompt: 'Build a separate read-only Control Plane MCP. Tools: agent list, bot /stats, live metrics, health probes. Every tool declares a result bound (max ~30,000 chars), returns corrective errors on missing fields, and never reads, logs or returns DiagnosticsControlPlane__ApiToken or any secret. Mutations are out of scope until approval gates exist. Public docs must not publish command-functionality internals. Red-green tests first. Branch fresh off origin/dev; never reuse earlier branches; no force-push.'
+dependsOn: []
+goalId: problems-incidents-findings-consolidate-the-model-and-expose
+created: '2026-12-26T03:38:06.388Z'
+action: code
+status: pending
+updated: '2026-12-26T03:38:06.388Z'
